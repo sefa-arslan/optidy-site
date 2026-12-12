@@ -14,3 +14,15 @@ details:not([open])>:not(summary){display:none}
 .help-answer p{padding-right:32px;font-size:17px;line-height:1.65}
 @media(max-width:767px){.help-answer h2{font-size:19px}.help-answer p{padding-right:0}}
 .h-sentence{display:block}.hero-copy{container-type:inline-size}.hero h1{max-width:none;font-size:min(clamp(48px,4.8vw,70px),11cqi)}.capabilities article>div{container-type:inline-size}.capabilities h3{font-size:min(23px,7.8cqi)}@media(min-width:1280px){.hero h1{font-size:min(64px,11cqi)}}@media(max-width:767px){.hero h1{font-size:min(clamp(36px,10.5vw,54px),11cqi)}h2{font-size:min(32px,calc((100vw - 40px)/10.6))}.capabilities h3{font-size:min(22px,7.8cqi)}}@media(max-width:359px){.hero h1{font-size:min(36px,11cqi)}}@media(max-width:767px){.document h1{font-size:min(40px,calc((100vw - 40px)/8.8))}}
+
+/* Analytics cookie notice (portfolio standard, owner 2026-11-28). In normal flow before the header, never covers content. */
+[data-ga-notice]{display:none;background:#15171a;color:#f4f4f2;font:400 14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left))}
+html.ga-notice-pending [data-ga-notice],html.ga-notice-open [data-ga-notice]{display:block}
+[data-ga-notice] .ga-notice-inner{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+[data-ga-notice] p{margin:0;flex:1 1 280px;color:#f4f4f2;font:inherit;max-width:none}
+[data-ga-notice] a{color:inherit;text-decoration:underline}
+[data-ga-notice] [data-ga-reject]{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-decoration:underline;cursor:pointer}
+[data-ga-notice] [data-ga-accept]{font:600 14px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#15171a;background:#f4f4f2;border:0;border-radius:999px;min-height:44px;padding:0 20px;cursor:pointer}
+[data-ga-notice] [data-ga-accept]:focus-visible,[data-ga-notice] [data-ga-reject]:focus-visible,[data-ga-notice] a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+[data-ga-open]{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;text-decoration:underline;cursor:pointer}
+@media (prefers-reduced-motion:no-preference){[data-ga-notice]{animation:none}}
